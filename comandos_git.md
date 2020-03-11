@@ -65,9 +65,7 @@ push
 git init
 
 	Podemos ejecutar ese comando para crear localmente un repositorio con GIT y así utilizar todo 	el 
-        funcionamiento que GIT ofrece. Basta con estar ubicados dentro de la carpeta donde tenemos 	nuestro 
-        proyecto y ejecutar el comando. Cuando agreguemos archivos y un commit, se va a 	crear el branch 
-         master por defecto.
+        funcionamiento que GIT ofrece.
 
 git add + path
         Agrega al repositorio los archivos que indiquemos.
