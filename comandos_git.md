@@ -2,20 +2,26 @@ Comandos de Git:
 
 clone: Clona un repositorio dentro de un nuevo directorio.
 
-init       
-	Crea un repositorio de Git vacío o reinicia el que ya existe
+init: Crea un repositorio de Git vacío o reinicia el que ya existe.
+
 add        
 	Agrega contenido de carpetas al índice
+
 mv         
 	Mueve o cambia el nombre a archivos, directorios o enlaces simbólicos
+
 reset      
 	Reinicia el HEAD actual a un estado especifico
+
 rm        
 	Borra archivos del árbol de trabajo y del índice
+
 bisect     
 	Use la búsqueda binaria para encontrar el commit que introdujo el bug
+
 grep       
 	Imprime las líneas que concuerdan con el patron
+
 log        
 	Muestra los logs de los commits
 show       
