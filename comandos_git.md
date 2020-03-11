@@ -1,7 +1,7 @@
 Comandos de Git:
 
-clone      
-	Clona un repositorio dentro de un nuevo directorio
+clone: Clona un repositorio dentro de un nuevo directorio.
+
 init       
 	Crea un repositorio de Git vacío o reinicia el que ya existe
 add        
